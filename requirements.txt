@@ -1,0 +1,6 @@
+opencv-python
+numpy
+reportlab
+ultralytics
+mediapipe
+imageio-ffmpeg
